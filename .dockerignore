@@ -1,0 +1,35 @@
+# 1. Git version control
+.git
+.gitignore
+.gitattributes
+
+# 2. Local build artifacts
+build/
+bin/
+lib/
+out/
+CMakeCache.txt
+CMakeFiles/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.out
+unit_tests
+
+# 3. IDEs, Editors & DevContainer configs
+.vscode/
+.idea/
+.devcontainer/
+*.swp
+*.swo
+*~
+*.DS_Store
+
+# 4. Storage Engine temporary data files
+*.db
+*.bin
+*.data
+*.log
+*.page

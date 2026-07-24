@@ -1,0 +1,41 @@
+# 1. CMake & Ninja Build Directory
+build/
+bin/
+lib/
+out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+
+# 2. Compiled Binaries, Objects & Archives
+*.o
+*.obj
+*.so
+*.a
+*.dylib
+*.out
+*.app
+unit_tests
+
+# 3. IDEs, Editors & OS System Files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*.DS_Store
+*~
+
+# 4. Storage Engine & Test Artifacts
+*.db
+*.bin
+*.data
+*.log
+*.page

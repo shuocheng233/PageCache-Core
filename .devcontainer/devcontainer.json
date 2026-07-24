@@ -1,0 +1,17 @@
+{
+  "name": "C++ Docker Dev",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "options": [
+      "--tag", "pagecache-dev:latest"
+    ]
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cmake-tools"
+      ]
+    }
+  }
+}
